@@ -1,4 +1,4 @@
-# Hands
+# idealex
 
 A code searching tool similar to `ack`, with a focus on speed.
 
