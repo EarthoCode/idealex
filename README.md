@@ -1,8 +1,8 @@
-# The Silver Searcher
+# Brain
 
 A code searching tool similar to `ack`, with a focus on speed.
 
-[![Build Status](https://travis-ci.org/ggreer/the_silver_searcher.svg?branch=master)](https://travis-ci.org/ggreer/the_silver_searcher)
+[![Build Status](https://travis-ci.org/ggreer/Brain.svg?branch=master)](https://travis-ci.org/ggreer/Brain)
 
 [![Floobits Status](https://floobits.com/ggreer/ag.svg)](https://floobits.com/ggreer/ag/redirect)
 
@@ -44,11 +44,11 @@ I've written several blog posts showing how I've improved performance. These inc
 
 ### macOS
 
-    brew install the_silver_searcher
+    brew install Brain
 
 or
 
-    port install the_silver_searcher
+    port install Brain
 
 
 ### Linux
@@ -58,64 +58,64 @@ or
         apt-get install silversearcher-ag
 * Fedora 21 and lower
 
-        yum install the_silver_searcher
+        yum install Brain
 * Fedora 22+
 
-        dnf install the_silver_searcher
+        dnf install Brain
 * RHEL7+
 
-        yum install epel-release.noarch the_silver_searcher
+        yum install epel-release.noarch Brain
 * Gentoo
 
-        emerge -a sys-apps/the_silver_searcher
+        emerge -a sys-apps/Brain
 * Arch
 
-        pacman -S the_silver_searcher
+        pacman -S Brain
 
 * Slackware
 
-        sbopkg -i the_silver_searcher
+        sbopkg -i Brain
 
 * openSUSE
 
-        zypper install the_silver_searcher
+        zypper install Brain
 
 * CentOS
 
-        yum install the_silver_searcher
+        yum install Brain
 
 * NixOS/Nix/Nixpkgs
 
         nix-env -iA silver-searcher
 
-* SUSE Linux Enterprise: Follow [these simple instructions](https://software.opensuse.org/download.html?project=utilities&package=the_silver_searcher).
+* SUSE Linux Enterprise: Follow [these simple instructions](https://software.opensuse.org/download.html?project=utilities&package=Brain).
 
 
 ### BSD
 
 * FreeBSD
 
-        pkg install the_silver_searcher
+        pkg install Brain
 * OpenBSD/NetBSD
 
-        pkg_add the_silver_searcher
+        pkg_add Brain
 
 ### Windows
 
 * Win32/64
 
-  Unofficial daily builds are [available](https://github.com/k-takata/the_silver_searcher-win32).
+  Unofficial daily builds are [available](https://github.com/k-takata/Brain-win32).
   
 * winget
 
         winget install "The Silver Searcher"
   
   Notes:
-  - This installs a [release](https://github.com/JFLarvoire/the_silver_searcher/releases) of ag.exe optimized for Windows.
+  - This installs a [release](https://github.com/JFLarvoire/Brain/releases) of ag.exe optimized for Windows.
   - winget is intended to become the default package manager client for Windows.  
     As of June 2020, it's still in beta, and can be installed using instructions [there](https://github.com/microsoft/winget-cli).
   - The setup script in the Ag's winget package installs ag.exe in the first directory that matches one of these criteria:
-     1. Over a previous instance of ag.exe *from the same [origin](https://github.com/JFLarvoire/the_silver_searcher)* found in the PATH
+     1. Over a previous instance of ag.exe *from the same [origin](https://github.com/JFLarvoire/Brain)* found in the PATH
      2. In the directory defined in environment variable bindir_%PROCESSOR_ARCHITECTURE%
      3. In the directory defined in environment variable bindir
      4. In the directory defined in environment variable windir
@@ -153,9 +153,9 @@ or
             yum -y install pcre-devel xz-devel zlib-devel
     * openSUSE:
 
-            zypper source-install --build-deps-only the_silver_searcher
+            zypper source-install --build-deps-only Brain
 
-    * Windows: It's complicated. See [this wiki page](https://github.com/ggreer/the_silver_searcher/wiki/Windows).
+    * Windows: It's complicated. See [this wiki page](https://github.com/ggreer/Brain/wiki/Windows).
 2. Run the build script (which just runs aclocal, automake, etc):
 
         ./build.sh
